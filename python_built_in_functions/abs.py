@@ -14,5 +14,5 @@ temp_today = 3
 print(abs(temp_yesterday))   # 5 (5 steps away from zero)
 print(abs(temp_yesterday - temp_today))     # 8 (Total difference of 8 degrees)
 
-print(abs(-12.75))
-print(abs(3 + 4j))
+print(abs(-12.75))      # 12.75
+print(abs(3 + 4j))      # 5.0   (because sqrt(3^2 + 4^2) = 5.0)
