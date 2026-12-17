@@ -16,7 +16,8 @@ What does it do?
         3.1 If a 'default' value is provided, it returns that value (without raising an error).
         3.2 If no 'default' value is provided, it raises an 'AttributeError'.
 
-    4. Interesting note: If the attribute is a function or a method, 'getattr()' returns the method itself—which can then be called by adding '()' after it!
+    4. Interesting note: If the attribute is a function or a method, 'getattr()' returns the method itself
+    —which can then be called by adding '()' after it!
 """
 
 class Student:
