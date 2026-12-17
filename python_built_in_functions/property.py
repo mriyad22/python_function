@@ -5,6 +5,8 @@ while internally, you perform validation (e.g., ensuring age cannot be negative)
 The 'property()' function allows you to expose these operations with the syntax of a simple variable,
 sparing the external code from the overhead of explicit method calls (like 'get_area()' or 'set_age()').
 
+In other words, Using an attribute like a variable in Python.
+
 What does it do?
     1. Syntax: 'property(fget=None, fset=None, fdel=None, doc=None)'
     2. It is typically used as the '@property' decorator:
